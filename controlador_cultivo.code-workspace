@@ -1,0 +1,9 @@
+{
+  "folders": [
+    { "name": "Firmware (ESP-IDF)", "path": "Precision_Farm" },
+    { "name": "Montagem e Wokwi", "path": "projeto_final_micro" }
+  ],
+  "extensions": {
+    "recommendations": ["espressif.esp-idf-extension", "wokwi.wokwi-vscode"]
+  }
+}

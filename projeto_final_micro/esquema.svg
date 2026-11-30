@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 1600 1131"><title>Esquema de ligação do controlador de cultivo</title><rect width="1600" height="1131" fill="white"/>
+<text x="30" y="53" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="39" font-weight="700">Controlador de cultivo</text>
+<text x="1568" y="49" fill="#162d30" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700">ESP32 DevKit com ESP32-WROOM   /   Esquema de ligação CC</text>
+<text x="32" y="88" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="400">GPIO identifica o pino do ESP32. Etiquetas iguais representam o mesmo nó. GND é o retorno comum do controlador.</text>
+<rect x="30" y="110" width="750" height="274" rx="8" fill="white" stroke="#adc3bf" stroke-width="2"/>
+<text x="48" y="142" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">Entradas   ·   solo, ajuste da bomba e temperatura</text>
+<rect x="50" y="166" width="88" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="94.0" y="187" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GPIO34</text>
+<path d="M138 181h26" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="172" y="187" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">AO do sensor de solo (0 a 3,3 V)</text>
+<text x="50" y="218" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">Sensor de solo: confirme a alimentação e use GND comum.</text>
+<rect x="50" y="247" width="85" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="92.5" y="268" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">3V3</text>
+<path d="M135 262h33" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="168" y="256" width="60" height="12" rx="0" fill="white" stroke="#245b58" stroke-width="2"/>
+<path d="M228 262h28" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="256" y="247" width="85" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="298.5" y="268" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GND</text>
+<rect x="438" y="247" width="90" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="483.0" y="268" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GPIO32</text>
+<path d="M438 262h-76v29H198v-21m0 0 -5 7m5 -7 5 7" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="550" y="270" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">P1 · 10 kΩ (cursor)</text>
+<rect x="50" y="323" width="85" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="92.5" y="344" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">3V3</text>
+<path d="M135 338h24" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="159" y="332" width="41" height="12" rx="0" fill="white" stroke="#245b58" stroke-width="2"/>
+<path d="M200 338h50" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="220" cy="338" r="4.5" fill="#245b58"/>
+<path d="M220 338v21h140v-21h12" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="250" y="323" width="88" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="294.0" y="344" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GPIO27</text>
+<text x="151" y="322" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">4,7 kΩ</text>
+<text x="378" y="344" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">DQ do DS1821. VDD a 3V3 e GND a GND.</text>
+<text x="378" y="371" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">Sonda de temperatura ambiente, 3 fios.</text>
+<rect x="802" y="110" width="768" height="274" rx="8" fill="white" stroke="#adc3bf" stroke-width="2"/>
+<text x="820" y="142" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">LCD paralelo   ·   interface de 4 bits, somente escrita</text>
+<rect x="826" y="168" width="91" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="871.5" y="189" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GPIO21</text>
+<path d="M872 198v17" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="872" y="237" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">RS</text>
+<rect x="947" y="168" width="91" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="992.5" y="189" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GPIO22</text>
+<path d="M993 198v17" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="993" y="237" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">E</text>
+<rect x="1068" y="168" width="91" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="1113.5" y="189" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GPIO18</text>
+<path d="M1114 198v17" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1114" y="237" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">D4</text>
+<rect x="1189" y="168" width="91" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="1234.5" y="189" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GPIO19</text>
+<path d="M1235 198v17" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1235" y="237" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">D5</text>
+<rect x="1310" y="168" width="91" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="1355.5" y="189" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GPIO16</text>
+<path d="M1356 198v17" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1356" y="237" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">D6</text>
+<rect x="1431" y="168" width="91" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="1476.5" y="189" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GPIO17</text>
+<path d="M1477 198v17" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1477" y="237" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">D7</text>
+<path d="M824 248h722" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="825" y="276" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">RW e VSS a GND. VDD conforme o módulo. D0–D3 livres.</text>
+<text x="825" y="304" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">VO ao cursor de um trimpot de 10 kΩ, com extremos em VDD e GND.</text>
+<text x="825" y="332" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">Backlight A/K e resistor em série conforme o módulo.</text>
+<text x="825" y="360" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">Confira VIH do LCD. Se necessário, adapte os seis sinais de 3,3 V.</text>
+<rect x="30" y="400" width="962" height="340" rx="8" fill="white" stroke="#adc3bf" stroke-width="2"/>
+<text x="48" y="432" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">Bomba de irrigação   ·   chaveamento pelo negativo</text>
+<rect x="56" y="540" width="102" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="107.0" y="561" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GPIO25</text>
+<path d="M158 555h28" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="186" y="549" width="43" height="12" rx="0" fill="white" stroke="#245b58" stroke-width="2"/>
+<text x="177" y="532" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">100 Ω</text>
+<path d="M229 555h117" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="270" cy="555" r="4.5" fill="#245b58"/>
+<path d="M270 555v29" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="264" y="584" width="12" height="36" rx="0" fill="white" stroke="#245b58" stroke-width="2"/>
+<path d="M270 620v29h132" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="170" y="607" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">10 kΩ</text>
+<rect x="346" y="517" width="112" height="76" rx="0" fill="#f1f6f5" stroke="#245b58" stroke-width="2"/>
+<text x="402" y="545" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">Q1</text>
+<text x="402" y="570" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">N-MOSFET</text>
+<text x="324" y="546" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">G</text>
+<text x="415" y="511" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">D</text>
+<text x="414" y="613" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">S</text>
+<path d="M402 593v56" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="402" cy="649" r="4.5" fill="#245b58"/>
+<path d="M402 649v14" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="355" y="663" width="94" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="402.0" y="684" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GND</text>
+<path d="M402 517v-24H633" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M633 493v46" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="586" y="539" width="94" height="56" rx="0" fill="white" stroke="#245b58" stroke-width="2"/>
+<text x="633" y="573" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Bomba</text>
+<text x="642" y="524" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700">−</text>
+<text x="641" y="618" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700">+</text>
+<path d="M633 595v44h210" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M633 493H762v57" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="633" cy="493" r="4.5" fill="#245b58"/>
+<path d="M762 577v62" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="762" cy="639" r="4.5" fill="#245b58"/>
+<path d="M750 548h24l-12 23z" fill="#245b58"/>
+<path d="M749 574h26" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="783" y="557" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">D1</text>
+<text x="783" y="582" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">K</text>
+<rect x="843" y="624" width="119" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="902.5" y="645" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">+V bomba</text>
+<text x="489" y="674" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− da fonte CC da bomba ligado a GND.</text>
+<text x="53" y="714" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">Q1 com RDS(on) especificada a 3,3 V. D1 em paralelo, com o cátodo (faixa) no positivo.</text>
+<rect x="1012" y="400" width="558" height="340" rx="8" fill="white" stroke="#adc3bf" stroke-width="2"/>
+<text x="1030" y="432" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">Interface local   ·   botões momentâneos</text>
+<rect x="1035" y="478" width="119" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="1094.5" y="499" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GPIO13</text>
+<path d="M1154 493h74m0 0 47 -20m9 20h145" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1228" cy="493" r="4.5" fill="#245b58"/>
+<circle cx="1284" cy="493" r="4.5" fill="#245b58"/>
+<text x="1247" y="519" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">Menos</text>
+<rect x="1035" y="549" width="119" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="1094.5" y="570" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GPIO14</text>
+<path d="M1154 564h74m0 0 47 -20m9 20h145" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1228" cy="564" r="4.5" fill="#245b58"/>
+<circle cx="1284" cy="564" r="4.5" fill="#245b58"/>
+<text x="1247" y="590" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">Mais</text>
+<rect x="1035" y="620" width="119" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="1094.5" y="641" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GPIO33</text>
+<path d="M1154 635h74m0 0 47 -20m9 20h145" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1228" cy="635" r="4.5" fill="#245b58"/>
+<circle cx="1284" cy="635" r="4.5" fill="#245b58"/>
+<text x="1247" y="661" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">OK</text>
+<path d="M1429 493v142h20" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1429" cy="564" r="4.5" fill="#245b58"/>
+<rect x="1449" y="620" width="93" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="1495.5" y="641" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GND</text>
+<text x="1035" y="713" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">Pull-ups internos ativos. Pressionar leva o GPIO a GND.</text>
+<rect x="30" y="756" width="1540" height="290" rx="8" fill="white" stroke="#adc3bf" stroke-width="2"/>
+<text x="48" y="788" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">Módulo duplo de relés 5 V   ·   bornes R1 e R2 no painel frontal</text>
+<rect x="52" y="857" width="100" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="102.0" y="878" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GPIO26</text>
+<path d="M152 872h41" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="193" y="822" width="170" height="117" rx="0" fill="#f1f6f5" stroke="#245b58" stroke-width="2"/>
+<text x="204" y="845" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">VCC</text>
+<text x="204" y="878" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">IN1</text>
+<text x="204" y="920" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">GND</text>
+<text x="274" y="875" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">K1</text>
+<text x="276" y="902" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">canal</text>
+<path d="M193 838h-19v-22h-17" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52" y="820" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">5 V módulo</text>
+<path d="M193 914h-32" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="70" y="899" width="91" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="115.5" y="920" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GND</text>
+<text x="376" y="839" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">Borne R1 · Exaustão</text>
+<rect x="375" y="860" width="106" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="428.0" y="881" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">+V K1</text>
+<path d="M481 875h21l40 -15m10 15h30" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="502" cy="875" r="4.5" fill="#245b58"/>
+<circle cx="552" cy="875" r="4.5" fill="#245b58"/>
+<text x="504" y="907" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700">COM</text>
+<text x="552" y="907" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700">NA</text>
+<rect x="582" y="853" width="96" height="44" rx="0" fill="white" stroke="#245b58" stroke-width="2"/>
+<text x="630" y="882" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">Exaustão</text>
+<path d="M678 875h12" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="690" y="860" width="90" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="735.0" y="881" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">−V K1</text>
+<text x="372" y="936" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">NF livre. Fonte CC própria do circuito da carga.</text>
+<rect x="814" y="857" width="100" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="864.0" y="878" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GPIO23</text>
+<path d="M914 872h41" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="955" y="822" width="170" height="117" rx="0" fill="#f1f6f5" stroke="#245b58" stroke-width="2"/>
+<text x="966" y="845" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">VCC</text>
+<text x="966" y="878" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">IN2</text>
+<text x="966" y="920" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">GND</text>
+<text x="1036" y="875" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">K2</text>
+<text x="1038" y="902" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">canal</text>
+<path d="M955 838h-19v-22h-17" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="814" y="820" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">5 V módulo</text>
+<path d="M955 914h-32" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="832" y="899" width="91" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="877.5" y="920" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">GND</text>
+<text x="1138" y="839" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">Borne R2 · Luz</text>
+<rect x="1137" y="860" width="106" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="1190.0" y="881" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">+V K2</text>
+<path d="M1243 875h21l40 -15m10 15h30" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1264" cy="875" r="4.5" fill="#245b58"/>
+<circle cx="1314" cy="875" r="4.5" fill="#245b58"/>
+<text x="1266" y="907" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700">COM</text>
+<text x="1314" y="907" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="700">NA</text>
+<rect x="1344" y="853" width="96" height="44" rx="0" fill="white" stroke="#245b58" stroke-width="2"/>
+<text x="1392" y="882" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">Luz</text>
+<path d="M1440 875h12" stroke="#245b58" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1452" y="860" width="90" height="30" rx="4" fill="#e9f3f0" stroke="#245b58" stroke-width="2"/>
+<text x="1497.0" y="881" fill="#162d30" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">−V K2</text>
+<text x="1134" y="936" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">NF livre. Fonte CC própria do circuito da carga.</text>
+<text x="53" y="981" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">Alimente o módulo duplo em 5 V. Verifique nível ativo e compatibilidade de IN1/IN2 com 3,3 V. Se necessário, use interface de nível.</text>
+<text x="53" y="1015" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">À direita dos botões, R1 (exaustão) e R2 (luz) expõem COM/NA. Respeite a polaridade e a supressão indicada pelo fabricante da carga.</text>
+<text x="31" y="1087" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">Alimentação</text>
+<text x="185" y="1087" fill="#162d30" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">ESP32 via USB. Fonte da bomba conforme tensão nominal e corrente de partida. Dimensione Q1, D1 e contatos para suas cargas.</text>
+</svg>

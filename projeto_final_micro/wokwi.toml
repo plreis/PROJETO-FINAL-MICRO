@@ -1,0 +1,6 @@
+# Simulador Wokwi do controlador de cultivo.
+# Usa a saída do "idf.py build" da pasta Precision_Farm: recompilou, a simulação já usa o código novo.
+[wokwi]
+version = 1
+firmware = '../Precision_Farm/build/flasher_args.json'
+elf = '../Precision_Farm/build/app-template.elf'

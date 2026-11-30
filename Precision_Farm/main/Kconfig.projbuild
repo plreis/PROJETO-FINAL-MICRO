@@ -1,0 +1,11 @@
+menu "Bancada de calibracao"
+config BANCADA_SSID
+    string "Nome do Wi-Fi (2,4 GHz)"
+    default "NOME_DA_REDE"
+config BANCADA_PASSWORD
+    string "Senha do Wi-Fi"
+    default "SENHA_DA_REDE"
+config BANCADA_URL
+    string "URL de coleta"
+    default "http://192.168.200.159:8765/coleta"
+endmenu

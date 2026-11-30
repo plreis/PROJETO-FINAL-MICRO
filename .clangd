@@ -1,0 +1,4 @@
+CompileFlags:
+  CompilationDatabase: /home/plreis/Área de trabalho/CULTIVO DE PRECISAO ESP32/Precision_Farm_PVT/build
+  Remove: [-m*, -f*]
+  BuiltinHeaders: QueryDriver

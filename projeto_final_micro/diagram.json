@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "author": "Controlador de cultivo - Microcontroladores",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+
+    { "type": "wokwi-lcd1602", "id": "lcd", "top": -300, "left": 160, "attrs": { "pins": "full" } },
+    { "type": "wokwi-potentiometer", "id": "contraste", "top": -330, "left": 520, "attrs": { "value": "300" } },
+    { "type": "wokwi-resistor", "id": "rLuzLCD", "top": -140, "left": 540, "rotate": 90, "attrs": { "value": "220" } },
+
+    { "type": "wokwi-pushbutton", "id": "btnMenu", "top": -100, "left": 170, "attrs": { "color": "yellow", "label": "MENU", "key": "1", "bounce": "1" } },
+    { "type": "wokwi-pushbutton", "id": "btnMenos", "top": -100, "left": 270, "attrs": { "color": "blue", "label": "-", "key": "2", "bounce": "1" } },
+    { "type": "wokwi-pushbutton", "id": "btnMais", "top": -100, "left": 370, "attrs": { "color": "green", "label": "+", "key": "3", "bounce": "1" } },
+
+    { "type": "wokwi-relay-module", "id": "k1", "top": 60, "left": 330, "attrs": { "transistor": "pnp" } },
+    { "type": "wokwi-relay-module", "id": "k2", "top": 170, "left": 330, "attrs": { "transistor": "pnp" } },
+    { "type": "wokwi-led", "id": "ledExaustor", "top": 40, "left": 560, "attrs": { "color": "blue", "label": "Exaustor" } },
+    { "type": "wokwi-resistor", "id": "rExaustor", "top": 110, "left": 600, "rotate": 90, "attrs": { "value": "330" } },
+    { "type": "wokwi-led", "id": "ledLuz", "top": 150, "left": 560, "attrs": { "color": "white", "label": "Painel LED" } },
+    { "type": "wokwi-resistor", "id": "rLuz", "top": 220, "left": 600, "rotate": 90, "attrs": { "value": "330" } },
+
+    { "type": "wokwi-potentiometer", "id": "solo", "top": -10, "left": -260, "attrs": { "value": "600" } },
+    { "type": "wokwi-ds18b20", "id": "sonda", "top": 120, "left": -250, "attrs": { "temperature": "26" } },
+    { "type": "wokwi-resistor", "id": "rPullup", "top": 110, "left": -150, "attrs": { "value": "4700" } },
+    { "type": "wokwi-led", "id": "ledBomba", "top": 230, "left": -230, "attrs": { "color": "cyan", "label": "Bomba" } },
+    { "type": "wokwi-resistor", "id": "rBomba", "top": 270, "left": -150, "attrs": { "value": "330" } },
+
+    { "type": "wokwi-text", "id": "tLCD", "top": -340, "left": 160, "attrs": { "text": "LCD 16x2 paralelo, 4 bits: RS=D21 E=D22 D4=D18 D5=D19 D6=RX2(16) D7=TX2(17)\nRW e VSS no GND, VDD no VIN (5 V), D0-D3 livres" } },
+    { "type": "wokwi-text", "id": "tContraste", "top": -360, "left": 510, "attrs": { "text": "Trimpot 10k\ncursor em V0" } },
+    { "type": "wokwi-text", "id": "tBotoes", "top": -130, "left": 170, "attrs": { "text": "Botoes do painel (teclas 1, 2, 3) MENU=D13  -=D14  +=D33  -> GND" } },
+    { "type": "wokwi-text", "id": "tReles", "top": 270, "left": 330, "attrs": { "text": "Modulo 2 reles SRD-05VDC (ativo em nivel BAIXO)\nR1 IN1=D26 exaustor | R2 IN2=D23 luz | VCC=VIN, GND\nNos bornes da caixa: COM e NA de cada rele" } },
+    { "type": "wokwi-text", "id": "tCargas", "top": 0, "left": 540, "attrs": { "text": "LEDs = cargas externas\n(fonte propria na caixa real)" } },
+    { "type": "wokwi-text", "id": "tSolo", "top": -60, "left": -300, "attrs": { "text": "Sonda capacitiva de solo\n(potenciometro simula) AO=D34" } },
+    { "type": "wokwi-text", "id": "tSonda", "top": 90, "left": -320, "attrs": { "text": "DS1821 (Wokwi usa DS18B20)\nDQ=D27 + 4k7 para 3V3" } },
+    { "type": "wokwi-text", "id": "tBomba", "top": 310, "left": -300, "attrs": { "text": "Modulo PWM da bomba\nSIG=D25 (LED simula)" } }
+  ],
+  "connections": [
+    [ "esp:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX0", "$serialMonitor:TX", "", [] ],
+
+    [ "lcd:VSS", "esp:GND.2", "black", [ "v20", "h-40" ] ],
+    [ "lcd:RW", "lcd:VSS", "black", [ "v10" ] ],
+    [ "lcd:K", "lcd:VSS", "black", [ "v14" ] ],
+    [ "lcd:VDD", "esp:VIN", "red", [ "v30", "h-200" ] ],
+    [ "lcd:RS", "esp:D21", "purple", [ "v40" ] ],
+    [ "lcd:E", "esp:D22", "orange", [ "v50" ] ],
+    [ "lcd:D4", "esp:D18", "green", [ "v60" ] ],
+    [ "lcd:D5", "esp:D19", "green", [ "v70" ] ],
+    [ "lcd:D6", "esp:RX2", "green", [ "v80" ] ],
+    [ "lcd:D7", "esp:TX2", "green", [ "v90" ] ],
+    [ "contraste:SIG", "lcd:V0", "gray", [ "v20" ] ],
+    [ "contraste:VCC", "lcd:VDD", "red", [ "v30" ] ],
+    [ "contraste:GND", "lcd:VSS", "black", [ "v40" ] ],
+    [ "rLuzLCD:1", "lcd:A", "red", [ "v-20" ] ],
+    [ "rLuzLCD:2", "contraste:VCC", "red", [] ],
+
+    [ "btnMenu:1.l", "esp:D13", "yellow", [ "h-20" ] ],
+    [ "btnMenos:1.l", "esp:D14", "blue", [ "h-20" ] ],
+    [ "btnMais:1.l", "esp:D33", "green", [ "h-20" ] ],
+    [ "btnMenu:2.r", "btnMenos:2.r", "black", [ "v20" ] ],
+    [ "btnMenos:2.r", "btnMais:2.r", "black", [ "v20" ] ],
+    [ "btnMais:2.r", "esp:GND.2", "black", [ "v30" ] ],
+
+    [ "k1:VCC", "esp:VIN", "red", [ "h-20" ] ],
+    [ "k1:GND", "esp:GND.2", "black", [ "h-30" ] ],
+    [ "k1:IN", "esp:D26", "orange", [ "h-40" ] ],
+    [ "k2:VCC", "k1:VCC", "red", [ "h-20" ] ],
+    [ "k2:GND", "k1:GND", "black", [ "h-30" ] ],
+    [ "k2:IN", "esp:D23", "orange", [ "h-50" ] ],
+
+    [ "k1:COM", "esp:VIN", "red", [ "h20" ] ],
+    [ "k1:NO", "ledExaustor:A", "blue", [ "h30" ] ],
+    [ "ledExaustor:C", "rExaustor:1", "black", [] ],
+    [ "rExaustor:2", "esp:GND.2", "black", [ "v20" ] ],
+    [ "k2:COM", "k1:COM", "red", [ "h20" ] ],
+    [ "k2:NO", "ledLuz:A", "white", [ "h30" ] ],
+    [ "ledLuz:C", "rLuz:1", "black", [] ],
+    [ "rLuz:2", "rExaustor:2", "black", [ "v20" ] ],
+
+    [ "solo:VCC", "esp:3V3", "red", [ "v20" ] ],
+    [ "solo:GND", "esp:GND.1", "black", [ "v30" ] ],
+    [ "solo:SIG", "esp:D34", "green", [ "v10" ] ],
+
+    [ "sonda:VCC", "esp:3V3", "red", [ "v30" ] ],
+    [ "sonda:GND", "esp:GND.1", "black", [ "v40" ] ],
+    [ "sonda:DQ", "esp:D27", "blue", [ "v20" ] ],
+    [ "rPullup:1", "sonda:DQ", "blue", [] ],
+    [ "rPullup:2", "esp:3V3", "red", [] ],
+
+    [ "esp:D25", "rBomba:2", "cyan", [ "h-20" ] ],
+    [ "rBomba:1", "ledBomba:A", "cyan", [] ],
+    [ "ledBomba:C", "esp:GND.1", "black", [ "v20" ] ]
+  ]
+}

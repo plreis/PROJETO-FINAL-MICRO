@@ -1,0 +1,4 @@
+## Dependências baixadas pelo gerenciador de componentes do ESP-IDF
+dependencies:
+  idf: ">=5.0"
+  espressif/onewire_bus: "^1.1.2"   # barramento 1-Wire gerado pelo periférico RMT

@@ -1,0 +1,17 @@
+{
+  "idf.currentSetup": "/home/plreis/.espressif/v6.1/esp-idf",
+  "idf.port": "/dev/ttyACM0",
+  "idf.flashType": "UART",
+  "idf.monitorBaudRate": "115200",
+  "idf.extensionActivationMode": "always",
+  "C_Cpp.intelliSenseEngine": "default",
+  "cmake.configureOnOpen": false,
+  "cmake.configureOnEdit": false,
+  "cmake.automaticReconfigure": false,
+  "cmake.autoSelectActiveFolder": false,
+  "cmake.options.advanced": {
+    "build": { "statusBarVisibility": "inherit", "inheritDefault": "hidden" },
+    "launch": { "statusBarVisibility": "inherit", "inheritDefault": "hidden" },
+    "debug": { "statusBarVisibility": "inherit", "inheritDefault": "hidden" }
+  }
+}

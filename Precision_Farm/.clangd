@@ -1,0 +1,4 @@
+CompileFlags:
+  CompilationDatabase: /home/plreis/esp/Precision_Farm_PVT/Precision_Farm/build
+  Remove: [-m*, -f*]
+  BuiltinHeaders: QueryDriver

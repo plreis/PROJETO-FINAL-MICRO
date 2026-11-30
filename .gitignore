@@ -1,0 +1,16 @@
+# Saída de compilação do ESP-IDF (regenerada por "idf.py build")
+build/
+**/build/
+
+# Componentes baixados pelo gerenciador do ESP-IDF (vêm do dependencies.lock)
+managed_components/
+
+# Configuração antiga gerada pelo menuconfig
+sdkconfig.old
+
+# Workspace do Espressif-IDE / Eclipse
+.metadata/
+
+# Python
+__pycache__/
+*.pyc
